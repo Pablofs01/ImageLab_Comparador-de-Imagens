@@ -97,12 +97,11 @@ Comparador_Imagens_Projeto/
 ├── tests/
 │   └── test_comparison.py
 ├── data/
-│   └── samples/
-│       ├── imagem_original.png
-│       └── imagem_modificada.png
+│   └── testes/
+│       ├── 1.png
+│       └── 2.png
 └── docs/
     ├── relatorio_tecnico.md
-    └── roteiro_apresentacao.md
 ```
 
 ## 10. Limitações e cuidados
@@ -119,12 +118,22 @@ Comparador_Imagens_Projeto/
 - OpenCV: leitura, processamento, morfologia, mapas de calor e composição visual.
 - NumPy: operações matriciais.
 - Pillow: exibição das imagens na interface Tkinter.
-- As imagens da pasta `data/samples` acompanham o projeto para demonstração.
+- As imagens da pasta `testes` acompanham o projeto para demonstração.
 - O ChatGPT foi utilizado como apoio à programação, depuração e documentação. A equipe deve revisar o código, executar os testes, compreender as etapas e declarar esse apoio conforme as regras da disciplina.
 
 ## 12. Identificação da equipe
 
-Integrantes: preencher antes da entrega.  
-Turma: preencher antes da entrega.  
+Integrantes: PABLO FERNANDES DE SOUZA, PEDRO DOUGLAS GONCALVES QUEIROZ, LUIS FELIPE ROMAO DE OLIVEIRA E LUCAS OLIVEIRA ALVES 
+Turma: 6º período de Engenharia de Computação.  
 Professor: Pedro Cândido.  
 Disciplina: Computação Gráfica.
+
+## Declaração de uso de Inteligência Artificial
+
+Durante o desenvolvimento do projeto ImageLab – Comparador de Imagens, foi utilizada a ferramenta ChatGPT, desenvolvida pela OpenAI, como apoio em algumas etapas do trabalho.
+
+A ferramenta foi utilizada para auxiliar na elaboração e correção de trechos de código Python, identificação e resolução de erros, melhorias na interface gráfica, organização da documentação e esclarecimento de conceitos relacionados à visão computacional e ao processamento de imagens.
+
+As sugestões fornecidas pela ferramenta foram analisadas e revisadas durante o desenvolvimento. O projeto foi executado e testado pelo estudante, que permanece responsável pelo código, pelas decisões tomadas e pelo resultado final apresentado.
+
+A inteligência artificial foi utilizada como ferramenta de apoio, não como substituta do aprendizado e da participação do estudante no desenvolvimento do projeto.
