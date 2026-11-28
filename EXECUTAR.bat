@@ -1,1 +1,0 @@
-@echo off\ncd /d "%~dp0"\npython app.py\npause\n
