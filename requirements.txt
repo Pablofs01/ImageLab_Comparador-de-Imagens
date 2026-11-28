@@ -1,0 +1,1 @@
+numpy>=1.26,<3\nopencv-python>=4.9\nPillow>=10\n
